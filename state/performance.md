@@ -1,9 +1,9 @@
 # Performance report
 
-_Updated 2026-12-01 07:51 UTC automatically by the autopilot._
+_Updated 2026-12-01 16:30 UTC automatically by the autopilot._
 
-- Videos posted: **39**
-- Judged so far (older than 48h, with metrics): **36**
+- Videos posted: **40**
+- Judged so far (older than 48h, with metrics): **37**
 - Learning is **ON**
 
 Club-intent score = 0.02 x views + likes + 4 x comments + 6 x shares + 3 x saves + 5 x profile views + 15 x follows + 25 x link clicks (TikTok + Instagram combined).
@@ -12,57 +12,58 @@ Club-intent score = 0.02 x views + likes + 4 x comments + 6 x shares + 3 x saves
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| allin | 18 | 0.64 | 0.8 | 34 |
-| quiz | 18 | 0.36 | 0.5 | 20 |
+| allin | 18 | 0.65 | 0.8 | 34 |
+| quiz | 19 | 0.36 | 0.5 | 19 |
 
 ## Content type
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| suckout | 4 | 0.66 | 0.6 | 28 |
-| badbeat | 8 | 0.64 | 0.8 | 35 |
-| cooler | 6 | 0.62 | 0.9 | 36 |
-| library | 14 | 0.43 | 0.6 | 25 |
-| rule_2_4 | 1 | 0.24 | 0.0 | 1 |
-| preflop_equity | 2 | 0.07 | 0.0 | 0 |
-| pot_odds | 1 | 0.07 | 0.0 | 0 |
+| suckout | 4 | 0.67 | 0.6 | 28 |
+| badbeat | 8 | 0.65 | 0.8 | 35 |
+| cooler | 6 | 0.63 | 0.9 | 36 |
+| library | 14 | 0.45 | 0.6 | 25 |
+| rule_2_4 | 1 | 0.26 | 0.0 | 1 |
+| preflop_equity | 2 | 0.08 | 0.0 | 0 |
+| pot_odds | 1 | 0.08 | 0.0 | 0 |
+| combos | 1 | 0.08 | 0.0 | 0 |
 
 ## Hook tag
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| none | 18 | 0.64 | 0.8 | 34 |
-| PRO LEVEL QUIZ | 8 | 0.45 | 1.0 | 37 |
+| none | 18 | 0.65 | 0.8 | 34 |
+| PRO LEVEL QUIZ | 8 | 0.46 | 1.0 | 37 |
 | POKER QUIZ | 2 | 0.44 | 0.5 | 26 |
-| QUICK QUIZ | 4 | 0.27 | 0.0 | 2 |
-| TEST YOUR GAME | 4 | 0.23 | 0.0 | 1 |
+| QUICK QUIZ | 5 | 0.25 | 0.0 | 1 |
+| TEST YOUR GAME | 4 | 0.25 | 0.0 | 1 |
 
 ## Caption CTA
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| Think you'd run better? Come prove it. | 3 | 0.76 | 1.9 | 78 |
-| Tag the friend who always gets lucky on the river. | 5 | 0.71 | 0.6 | 32 |
-| Would you have called? Be honest. | 3 | 0.58 | 0.3 | 14 |
-| Lucky or good? Tell me below. | 7 | 0.56 | 0.6 | 25 |
-| Drop your answer in the comments before the reveal. | 7 | 0.42 | 0.7 | 25 |
-| Comment A, B or C. No cheating! | 3 | 0.40 | 0.8 | 39 |
-| Tag the friend who always gets this wrong. | 6 | 0.31 | 0.4 | 10 |
-| Got it right? Come prove it at the tables. | 2 | 0.24 | 0.0 | 1 |
+| Think you'd run better? Come prove it. | 3 | 0.77 | 1.9 | 78 |
+| Tag the friend who always gets lucky on the river. | 5 | 0.72 | 0.6 | 32 |
+| Would you have called? Be honest. | 3 | 0.59 | 0.3 | 14 |
+| Lucky or good? Tell me below. | 7 | 0.57 | 0.6 | 25 |
+| Drop your answer in the comments before the reveal. | 7 | 0.44 | 0.7 | 25 |
+| Comment A, B or C. No cheating! | 4 | 0.33 | 0.6 | 29 |
+| Tag the friend who always gets this wrong. | 6 | 0.32 | 0.4 | 10 |
+| Got it right? Come prove it at the tables. | 2 | 0.26 | 0.0 | 1 |
 
 ## Time slot
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| midday | 4 | 0.79 | 1.2 | 61 |
-| evening | 32 | 0.46 | 0.6 | 23 |
+| midday | 4 | 0.80 | 1.2 | 61 |
+| evening | 33 | 0.46 | 0.6 | 22 |
 
 ## Music
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| silent | 2 | 0.71 | 0.7 | 33 |
-| generated beat | 34 | 0.49 | 0.6 | 26 |
+| silent | 2 | 0.72 | 0.7 | 33 |
+| generated beat | 35 | 0.49 | 0.6 | 26 |
 
 ## Top videos
 
@@ -78,9 +79,9 @@ Club-intent score = 0.02 x views + likes + 4 x comments + 6 x shares + 3 x saves
 
 | Video | Score | Views | Likes | Comments | Shares |
 |---|---:|---:|---:|---:|---:|
+| [One ace is on the board. How many A-10 combos are left?](https://www.instagram.com/reel/DgUVhZ9pDTp/) | 0.0 | 0 | 0 | 0 | 0 |
 | [Pot is 96bb. Villain bets 24bb (1/4 pot). What equity do you need to call?](https://www.instagram.com/reel/DgRz6yfIPJF/) | 0.0 | 0 | 0 | 0 | 0 |
 | [Pocket Sevens vs AQ suited, all in preflop. What's your equity?](https://www.instagram.com/reel/DgPTZIax8er/) | 0.0 | 0 | 0 | 0 | 0 |
 | [gen-allin-00017](https://www.instagram.com/reel/DgOdmXKTi1s/) | 0.0 | 0 | 0 | 0 | 0 |
 | [Pocket Aces vs A9 offsuit, all in preflop. What's your equity?](https://www.instagram.com/reel/DgMtZ-vpfRz/) | 0.0 | 0 | 0 | 0 | 0 |
-| [How many combinations of Ace-King exist?](https://www.instagram.com/reel/DgHuLlHEQag/) | 0.0 | 0 | 0 | 0 | 0 |
 
