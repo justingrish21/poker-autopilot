@@ -1,9 +1,9 @@
 # Performance report
 
-_Updated 2026-12-08 11:09 UTC automatically by the autopilot._
+_Updated 2026-12-09 02:51 UTC automatically by the autopilot._
 
-- Videos posted: **52**
-- Judged so far (older than 48h, with metrics): **49**
+- Videos posted: **53**
+- Judged so far (older than 48h, with metrics): **50**
 - Learning is **ON**
 
 Club-intent score = 0.02 x views + likes + 4 x comments + 6 x shares + 3 x saves + 5 x profile views + 15 x follows + 25 x link clicks (TikTok + Instagram combined).
@@ -12,59 +12,59 @@ Club-intent score = 0.02 x views + likes + 4 x comments + 6 x shares + 3 x saves
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| allin | 23 | 0.68 | 0.7 | 28 |
+| allin | 24 | 0.68 | 0.6 | 28 |
 | quiz | 26 | 0.34 | 0.3 | 14 |
 
 ## Content type
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| badbeat | 11 | 0.68 | 0.7 | 28 |
 | cooler | 6 | 0.68 | 0.9 | 36 |
-| suckout | 6 | 0.67 | 0.4 | 21 |
+| badbeat | 12 | 0.68 | 0.6 | 28 |
+| suckout | 6 | 0.66 | 0.4 | 21 |
 | library | 14 | 0.50 | 0.6 | 25 |
 | rule_2_4 | 3 | 0.20 | 0.0 | 0 |
-| preflop_equity | 4 | 0.14 | 0.0 | 0 |
-| pot_odds | 2 | 0.14 | 0.0 | 0 |
-| combos | 2 | 0.14 | 0.0 | 0 |
-| outs | 1 | 0.14 | 0.0 | 0 |
+| preflop_equity | 4 | 0.13 | 0.0 | 0 |
+| pot_odds | 2 | 0.13 | 0.0 | 0 |
+| combos | 2 | 0.13 | 0.0 | 0 |
+| outs | 1 | 0.13 | 0.0 | 0 |
 
 ## Hook tag
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| none | 23 | 0.68 | 0.7 | 28 |
+| none | 24 | 0.68 | 0.6 | 28 |
 | PRO LEVEL QUIZ | 11 | 0.41 | 0.7 | 27 |
 | QUICK QUIZ | 5 | 0.31 | 0.0 | 1 |
 | POKER QUIZ | 5 | 0.28 | 0.2 | 10 |
-| TEST YOUR GAME | 5 | 0.28 | 0.0 | 1 |
+| TEST YOUR GAME | 5 | 0.27 | 0.0 | 1 |
 
 ## Caption CTA
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
-| Tag the friend who always gets lucky on the river. | 8 | 0.74 | 0.5 | 25 |
-| Think you'd run better? Come prove it. | 4 | 0.73 | 1.4 | 59 |
+| Tag the friend who always gets lucky on the river. | 8 | 0.73 | 0.5 | 25 |
+| Think you'd run better? Come prove it. | 5 | 0.73 | 1.2 | 52 |
 | Lucky or good? Tell me below. | 7 | 0.62 | 0.6 | 25 |
-| Would you have called? Be honest. | 4 | 0.60 | 0.2 | 11 |
+| Would you have called? Be honest. | 4 | 0.59 | 0.2 | 11 |
 | Drop your answer in the comments before the reveal. | 9 | 0.41 | 0.5 | 20 |
 | Comment A, B or C. No cheating! | 4 | 0.38 | 0.6 | 29 |
 | Tag the friend who always gets this wrong. | 9 | 0.30 | 0.2 | 6 |
-| Got it right? Come prove it at the tables. | 4 | 0.24 | 0.0 | 0 |
+| Got it right? Come prove it at the tables. | 4 | 0.23 | 0.0 | 0 |
 
 ## Time slot
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
 | midday | 8 | 0.57 | 0.6 | 31 |
-| evening | 41 | 0.49 | 0.5 | 19 |
+| evening | 42 | 0.49 | 0.5 | 19 |
 
 ## Music
 
 | Option | Videos | Avg rank (0-1) | Avg score | Avg views |
 |---|---:|---:|---:|---:|
 | silent | 2 | 0.78 | 0.7 | 33 |
-| generated beat | 47 | 0.49 | 0.5 | 20 |
+| generated beat | 48 | 0.49 | 0.5 | 20 |
 
 ## Top videos
 
